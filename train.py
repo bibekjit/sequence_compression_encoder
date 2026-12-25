@@ -39,7 +39,7 @@ EPOCHS = 10
 WARMUP_RATE = 0.05
 SEEDS = [0, 42, 101]
 
-DATA_FILE = "data/amazon_reviews_data.csv"
+DATA_FILE = "datasets/amazon_reviews_data.csv"
 TOKENIZER_FILE = "tokenizer.pkl"
 CKPT_DIR = "checkpoints"
 RESULTS_DIR = "results"
