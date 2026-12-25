@@ -1,0 +1,9 @@
+torch==2.9.1+cu126
+numpy==2.3.5
+pandas==2.3.3
+scikit-learn==1.8.0
+multimolecule==0.2.3
+rotary-embedding-torch==0.9.1
+spacy==3.8.15
+tqdm==4.67.1
+torchinfo==1.8.0
