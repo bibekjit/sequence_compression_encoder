@@ -165,9 +165,9 @@ unzip data.zip && rm data.zip
 
 ## Custom Tokenizer & Preprocessing
 
-To keep the from-scratch comparison controlled and identical across all baselines, all experiments use a custom subword tokenizer (`custom_tokenizer.py` + `tokenizer.pkl`, ~28 MB) alongside regex + `spaCy` (`en_core_web_sm`) text normalization in `utils.py`.
+To keep the from-scratch comparison controlled and identical across all baselines, all experiments use a custom subword tokenizer (`custom_tokenizer.py` + `tokenizer.pkl`, ~28 MB) alongside regex + `spaCy` (`en_core_web_sm`) text normalization in `utils.py`. All the datasets except for SNLI are already preprocessed in the release files, as per the repo. 
 
-* **Special token IDs:** `FactorizeEmbeddingLayer` assumes token ID `0` is `<pad>` (for padding masks) and token ID `2` marks `<eos>` / premise–hypothesis segment boundaries (used for SNLI).
+* **Special token IDs:** `FactorizeEmbeddingLayer` assumes token ID `0` is `<pad>` (for padding masks) and token ID `2` marks `<sep>` / premise–hypothesis segment boundaries (used for SNLI).
 * **Layer independence:** `CustCompression` operates purely on continuous `(B, L, D)` embeddings and boolean `(B, L)` masks and can be paired with any Hugging Face or custom tokenizer.
 
 ---
