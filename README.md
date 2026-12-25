@@ -172,6 +172,32 @@ To keep the from-scratch comparison controlled and identical across all baseline
 
 ---
 
+## Compression layer attention plots (local window)
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="results/img1.png" width="100%" />
+      <br />
+    </td>
+    <td align="center" width="50%">
+      <img src="results/img2.png" width="100%" />
+      <br />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="results/img4.png" width="100%" />
+      <br />
+    </td>
+    <td align="center" width="50%">
+      <img src="results/img3.png" width="100%" />
+      <br />
+    </td>
+  </tr>
+</table>
+
+---
+
 ## Repository Structure & Reproduction
 
 ```text
