@@ -133,7 +133,7 @@ Because parameter shapes depend only on window size $K$ (not stride $S$), checkp
 Preprocessed train/valid/test CSVs are hosted in **GitHub Releases** (`v1.0-data`) to keep the Git history lightweight:
 
 | Dataset | CSV Filename | Task | Classes | `MAXLEN` | `BATCH_SIZE` | `CREATE_ENTAIL` | `TRAIN` | `VALID` | `TEST` |
-| :--- | :--- | :--- | :---: | :---: | :---: | :---: |
+| :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Amazon Reviews** | `data/amazon_reviews_data.csv` | Sentiment (5-star) | 5 | 256 | 64 | `False` | 48K | 12K | 20K |
 | **IMDB** | `data/imdb_data.csv` | Binary Sentiment | 2 | 512 | 32 | `False` | 20K | 5K | 25K |
 | **20 Newsgroups** | `data/news20_data.csv` | Topic Classification | 20 | 256 | 16 | `False` | 8.8K | 2.2K | 7.3K |
