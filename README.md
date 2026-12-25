@@ -132,20 +132,20 @@ Because parameter shapes depend only on window size $K$ (not stride $S$), checkp
 
 Preprocessed train/valid/test CSVs are hosted in **GitHub Releases** (`v1.0-data`) to keep the Git history lightweight:
 
-| Dataset | CSV Filename | Task | Classes | `MAXLEN` | `BATCH_SIZE` | `CREATE_ENTAIL` |
+| Dataset | CSV Filename | Task | Classes | `MAXLEN` | `BATCH_SIZE` | `CREATE_ENTAIL` | `TRAIN` | `VALID` | `TEST` |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
-| **Amazon Reviews** | `data/amazon_reviews_data.csv` | Sentiment (5-star) | 5 | 256 | 64 | `False` |
-| **IMDB** | `data/imdb_data.csv` | Binary Sentiment | 2 | 512 | 32 | `False` |
-| **20 Newsgroups** | `data/news20_data.csv` | Topic Classification | 20 | 256 | 16 | `False` |
-| **SNLI** | `data/snli_data.csv` | Natural Language Inference | 3 | 256 | 64 | `True` |
-| **Yahoo! Answers** | `data/yahoo_data.csv` | Q&A Topic Classification | 10 | 256 | 64 | `False` |
-| **Yelp Reviews** | `data/yelp_reviews_data.csv` | Sentiment (5-star) | 5 | 512 | 64 | `False` |
+| **Amazon Reviews** | `data/amazon_reviews_data.csv` | Sentiment (5-star) | 5 | 256 | 64 | `False` | 48K | 12K | 20K |
+| **IMDB** | `data/imdb_data.csv` | Binary Sentiment | 2 | 512 | 32 | `False` | 20K | 5K | 25K |
+| **20 Newsgroups** | `data/news20_data.csv` | Topic Classification | 20 | 256 | 16 | `False` | 8.8K | 2.2K | 7.3K |
+| **SNLI** | `data/snli_data.csv` | Natural Language Inference | 3 | 256 | 64 | `True` | 60K | 5K | 9.8K |
+| **Yahoo! Answers** | `data/yahoo_data.csv` | Q&A Topic Classification | 10 | 256 | 64 | `False` | 110K | 27K | 41K |
+| **Yelp Reviews** | `data/yelp_reviews_data.csv` | Sentiment (5-star) | 5 | 512 | 64 | `False` | 32K | 8K | 50K |
 
-Download and extract into `data/`:
+Download and extract into `datasets/`:
 
 ```bash
-curl -L https://github.com/bibekjit/sequence_compression_encoder/releases/download/v1.0-data/data.zip -o data.zip
-unzip data.zip && rm data.zip
+curl -L https://github.com/bibekjit/sequence_compression_encoder/releases/download/v1.0_data/datasets.zip -o datasets.zip
+unzip datasets.zip && rm datasets.zip
 ```
 
 ---
